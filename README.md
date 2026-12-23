@@ -43,4 +43,4 @@ The image folder also contains additional lab images for future experiments. Bef
 ## Author
 
 Sayantan Roy  
-M.Tech in Computer Science and Engineering, 1st Semester
+M.Tech in Computer Science and Engineering
