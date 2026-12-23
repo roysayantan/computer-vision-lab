@@ -1,16 +1,21 @@
 # Computer Vision Lab
 
-Computer Vision laboratory assignments completed as part of M.Tech in Computer Science and Engineering.
+Academic Python Programming and Computer Vision Lab work for M.Tech in Computer Science and Engineering, 1st Semester.
 
-## Assignments
+## Python Programming Assignment
 
-1. [Excel Data Handling](01_Excel_Data_Handling.ipynb)
-2. [Grayscale Image Processing](02_Grayscale_Image_Processing.ipynb)
-3. [Image Noise and Filtering](03_Image_Noise_and_Filtering.ipynb)
-4. [RGB and YCbCr Processing](04_RGB_and_YCbCr_Processing.ipynb)
-5. [Color Histogram Equalization](05_Color_Histogram_Equalization.ipynb)
-6. [Thresholding and Otsu Method](06_Thresholding_and_Otsu_Method.ipynb)
-7. [Linear Contrast Stretching](07_Linear_Contrast_Stretching.ipynb)
+- [Excel Data Handling Using Python Loops](01_Excel_Data_Handling.ipynb)
+
+## Computer Vision Lab Experiments
+
+1. [Grayscale Image Processing](02_Grayscale_Image_Processing.ipynb)
+2. [Image Noise and Filtering](03_Image_Noise_and_Filtering.ipynb)
+3. [RGB and YCbCr Processing](04_RGB_and_YCbCr_Processing.ipynb)
+4. [Color Histogram Equalization](05_Color_Histogram_Equalization.ipynb)
+5. [Thresholding and Otsu Method](06_Thresholding_and_Otsu_Method.ipynb)
+6. [Linear Contrast Stretching](07_Linear_Contrast_Stretching.ipynb)
+
+This repository includes the separate Excel assignment and Computer Vision Lab Experiments 1–6. The filename prefixes 01–07 are used for repository ordering; the notebook headings follow the official lab experiment numbering. Experiments 7–12 from the lab question sheet are not included.
 
 ## Technologies
 
@@ -31,11 +36,11 @@ The input images required by the notebooks are:
 - `Exp-5_Car-Gray_2.webp`
 - `Experi_6-7-8_Lena_Low-contrast.webp`
 
-All seven notebooks have been executed successfully with the included input images and contain saved results. Assignment 1 generates its own Excel files. The Gaussian noise experiment generates random noise, so results may vary slightly each time.
+All seven notebooks have been executed successfully with the included input images and contain saved results. The Python Programming assignment generates its own Excel files. The Gaussian noise experiment generates random noise, so results may vary slightly each time.
 
 The image folder also contains additional lab images for future experiments. Before publishing publicly, ensure you have redistribution permission for the supplied images.
 
 ## Author
 
 Sayantan Roy  
-M.Tech in Computer Science and Engineering
+M.Tech in Computer Science and Engineering, 1st Semester
